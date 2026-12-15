@@ -3,7 +3,6 @@
 """
 Created on Tue Oct 18 13:09:04 2022
 
-@author: dgrimes
 """
 
 import random
